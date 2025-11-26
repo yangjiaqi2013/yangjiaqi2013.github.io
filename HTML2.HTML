@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 这是网站的头部 -->
+    <header>
+        <h1>欢迎来到我的小窝！</h1>
+        <p>一个零基础手工搭建的网站</p>
+    </header>
+
+    <!-- 导航栏 -->
+    <nav>
+        <a href="#about">关于我</a>
+        <a href="#hobby">我的爱好</a>
+        <a href="#contact">联系我</a>
+    </nav>
+
+    <!-- 这是网站的主要内容区 -->
+    <main>
+        <section id="about">
+            <h2>关于我</h2>
+            <p>你好！我是一个正在学习手工搭建网站的初学者。喜欢，热爱电子产品与科技！</p>
+            <img src="https://youke1.picui.cn/s1/2025/11/26/6926974508b36.jpg" alt="这是我的学校：东胜区第七小学">
+        </section>
+
+        <section id="hobby">
+            <h2>我的爱好</h2>
+            <ul>
+                <li>敲代码</li>
+                <li>听音乐</li>
+                <li>摄影</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>联系我</h2>
+            <p>邮箱：<a href="mailto:3830785412@qq.com">3830785412@qq.com</a></p>
+            <p>微信号：<a href="mailto:yangjiapi135800-123">yangjiapi135800-123</a></p>
+        </section>
+    </main>
+
+    <!-- 这是网站的底部 -->
+    <footer>
+        <p>&copy; 2025 我的网站、杨家琪. 版权所有.</p>
+    </footer>
+
+    <!-- 音乐播放器 -->
+    <div class="music-player">
+        <div class="player-controls">
+            <button id="playBtn">🎵 播放音乐</button>
+            <button id="pauseBtn">⏸️ 暂停</button>
+            <span class="music-title">背景音乐</span>
+            <div class="volume-control">
+                <span>音量:</span>
+                <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="0.3">
+            </div>
+        </div>
+    </div>
+
+    <!-- 音乐文件 -->
+    <audio id="bgMusic" loop>
+        <!-- 将下面的 music.mp3 替换为你自己的音乐文件 -->
+        <source src="3Strikes.mp3" type="audio/mpeg">
+        <source src="music.ogg" type="audio/ogg">
+        您的浏览器不支持音频元素。
+    </audio>
+
+    <!-- 引入JavaScript文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
